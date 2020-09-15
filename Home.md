@@ -1,0 +1,4 @@
+Welcome to the Computer-Applications wiki!
+Assignment 1
+Flyer
+My favorite hobby, sport, or just thing in general is lacrosse, so i did my flyer about it. We have a scrimmage coming up in the next couple of weeks so that was the main idea of my flyer. I first thought of a layout of the flyer and thought horizontal was the way to go. I then changed the background to orange to attract more eyes to the flyer and to match a school color. The lettering is purple to also go along with the school spirit. Since the main idea is the scrimmage i made that part of the flyer the most bold, with the biggest font. I added a picture to show what lacrosse looks like, our uniforms, protection, and sticks we use, for people who had never seen the sport. I included little things like the amount of time and the rules of the game to inform people how it is played. 
